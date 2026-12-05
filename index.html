@@ -151,7 +151,7 @@ h2{font:300 clamp(36px,5vw,60px)/1.05 "Cormorant Garamond",serif;margin:0 0 14px
 .pv-body.loading::after{content:"";position:absolute;left:50%;top:50%;width:36px;height:36px;margin:-18px;border:2px solid #ccc;border-top-color:var(--red);border-radius:50%;animation:spin .8s linear infinite}
 .pv-note{position:absolute;left:0;right:0;bottom:-34px;margin:0;text-align:center;font-size:12px;color:var(--mute)}
 .pv-wrap{padding-bottom:44px}
-@media(max-width:700px){.pcard{grid-template-columns:minmax(0,1fr)}.pcard .pimg img{aspect-ratio:3/2;min-height:0}.pv-open{padding:8px 12px;font-size:12px}.pv-t b{font-size:17px}}
+@media(max-width:700px){.pcard .pb{flex-wrap:nowrap;gap:8px}.pcard .pb a,.pcard .pb button{flex:1 1 0;min-width:0;padding:10px 6px;font-size:12px;letter-spacing:.04em;white-space:nowrap}.pcard{grid-template-columns:minmax(0,1fr)}.pcard .pimg img{aspect-ratio:3/2;min-height:0}.pv-open{padding:8px 12px;font-size:12px}.pv-t b{font-size:17px}}
 /* contact */
 .contact{text-align:center}.contact p{color:var(--mute);margin:0 auto 26px}@media(min-width:760px){.contact p.one{white-space:nowrap}}
 .btn{display:inline-flex;align-items:center;gap:10px;border:1px solid #555;padding:14px 24px;text-decoration:none;letter-spacing:.12em;font-size:13px;margin:6px;min-height:48px}
