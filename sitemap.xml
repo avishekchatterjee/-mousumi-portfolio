@@ -2,12 +2,16 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://mousumiroychowdhury.com/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
+    <image:image><image:loc>https://mousumiroychowdhury.com/images/a-lonely-road-into-the-clouds.jpg</image:loc></image:image>
     <image:image><image:loc>https://mousumiroychowdhury.com/images/a-mothers-promise.jpg</image:loc></image:image>
     <image:image><image:loc>https://mousumiroychowdhury.com/images/about-mousumi.jpg</image:loc></image:image>
     <image:image><image:loc>https://mousumiroychowdhury.com/images/adorned-in-fire-and-gold.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mousumiroychowdhury.com/images/carved-out-of-light.jpg</image:loc></image:image>
     <image:image><image:loc>https://mousumiroychowdhury.com/images/consumed-by-fire.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mousumiroychowdhury.com/images/dawn-wakes-the-roof-of-africa.jpg</image:loc></image:image>
     <image:image><image:loc>https://mousumiroychowdhury.com/images/empress-in-silver-light.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mousumiroychowdhury.com/images/every-petal-sings-its-own-colour.jpg</image:loc></image:image>
     <image:image><image:loc>https://mousumiroychowdhury.com/images/god-in-the-doorway-tram-passes-by.jpg</image:loc></image:image>
     <image:image><image:loc>https://mousumiroychowdhury.com/images/gods-born-in-darkness.jpg</image:loc></image:image>
     <image:image><image:loc>https://mousumiroychowdhury.com/images/golden-glide.jpg</image:loc></image:image>
@@ -29,6 +33,7 @@
     <image:image><image:loc>https://mousumiroychowdhury.com/images/suffocation-has-a-texture.jpg</image:loc></image:image>
     <image:image><image:loc>https://mousumiroychowdhury.com/images/the-chai-master-s-ritual.jpg</image:loc></image:image>
     <image:image><image:loc>https://mousumiroychowdhury.com/images/the-city-that-will-not-wait-for-you.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mousumiroychowdhury.com/images/the-first-snow-whispers-down-the-valley.jpg</image:loc></image:image>
     <image:image><image:loc>https://mousumiroychowdhury.com/images/the-grand-rath-yatra-procession.jpg</image:loc></image:image>
     <image:image><image:loc>https://mousumiroychowdhury.com/images/the-man-who-outlived-the-century.jpg</image:loc></image:image>
     <image:image><image:loc>https://mousumiroychowdhury.com/images/the-mother-who-waits-for-mother.jpg</image:loc></image:image>
@@ -41,5 +46,9 @@
     <image:image><image:loc>https://mousumiroychowdhury.com/images/two-worlds-one-face.jpg</image:loc></image:image>
     <image:image><image:loc>https://mousumiroychowdhury.com/images/voice-of-the-savanna.jpg</image:loc></image:image>
     <image:image><image:loc>https://mousumiroychowdhury.com/images/wanderers-of-the-ancient-plain.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mousumiroychowdhury.com/images/where-autumn-dares-to-bloom-among-stone.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mousumiroychowdhury.com/images/where-the-river-shows-the-road.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mousumiroychowdhury.com/images/where-the-world-goes-quiet.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mousumiroychowdhury.com/images/where-tomorrow-s-herd-begins.jpg</image:loc></image:image>
   </url>
 </urlset>
