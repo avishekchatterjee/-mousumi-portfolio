@@ -118,6 +118,7 @@ h2{font:300 clamp(36px,5vw,60px)/1.05 "Cormorant Garamond",serif;margin:0 0 14px
 .minor{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 .dist{border:1px solid var(--line);padding:22px 24px;background:var(--bg2)}
 .dist b{display:block;font:400 30px/1 "Cormorant Garamond",serif}.dist p{color:var(--mute);margin:8px 0 0;font-size:14px}
+.dist.cert{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:18px;align-items:center}.dist.cert a{display:block;line-height:0;border:1px solid #4a3d16;cursor:zoom-in}.dist.cert img{width:100%;height:auto}.dist.cert .vc{display:inline-block;margin-top:10px;font-size:12px;letter-spacing:.14em;color:var(--gold)}
 .dist.cog{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:18px;align-items:center;cursor:zoom-in}.dist.cog img{width:100%;aspect-ratio:3/2;object-fit:cover}
 .pat{margin-top:24px;color:var(--mute);font-size:14px}.pat b{color:var(--ink);font-weight:400;letter-spacing:.1em}
 /* about */
@@ -184,7 +185,7 @@ footer nav a{font-size:13px;color:var(--mute)}
  .golds{grid-template-columns:minmax(0,1fr)}.stats{grid-template-columns:repeat(3,minmax(0,1fr))}.stats div:nth-child(4){border-left:0}.stats div{border-top:1px solid var(--line)}}
 @media(max-width:600px){header{padding:10px 16px;flex-direction:column;align-items:flex-start;gap:4px}nav{width:100%;justify-content:space-between;gap:10px}nav a{font-size:13px}.logo small{margin-top:3px;font-size:10px}.logo small.l2{margin-top:1px}
  .hero{height:auto;min-height:0;padding-top:var(--hdr,88px)} #slides{position:relative;width:100%;aspect-ratio:3/2;background:#000} .hero img{object-fit:contain;object-position:center} .hero::after{display:none} .hcap{position:static;padding:18px 16px 30px;gap:16px} .hcap h1{font-size:clamp(36px,11vw,48px)}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats div{border-left:0}.stats div:last-child{grid-column:1/-1}
- .grid{columns:1}.tile figcaption{opacity:1;padding:28px 12px 10px}.minor,.facts,.kit .cols,.feats,.dist.cog{grid-template-columns:minmax(0,1fr)}.btn{width:100%;justify-content:center;margin:6px 0}.chip{white-space:normal}footer nav{gap:16px}.lb .pv,.lb .nx{top:auto;bottom:16px;transform:none}}
+ .grid{columns:1}.tile figcaption{opacity:1;padding:28px 12px 10px}.minor,.facts,.kit .cols,.feats,.dist.cog,.dist.cert{grid-template-columns:minmax(0,1fr)}.btn{width:100%;justify-content:center;margin:6px 0}.chip{white-space:normal}footer nav{gap:16px}.lb .pv,.lb .nx{top:auto;bottom:16px;transform:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 </style></head><body>
 <header id="top"><a class="logo" href="#home">Dr. Mousumi Roychowdhury<small>MD, FIAMS</small><small class="l2">PHOTOGRAPHER · A IAAP</small></a>
@@ -231,7 +232,7 @@ footer nav a{font-size:13px;color:var(--mute)}
  <div class="golds" id="golds"></div>
  <div class="tally" id="tally"></div>
  <div class="minor">
-  <div class="dist"><b style="color:var(--gold)">A IAAP · Artist</b><p>Distinction of the International Association of Art Photographers, earned through acceptances and awards in IAAP-patronised exhibitions. It follows her earlier P IAAP (Pioneer) and J IAAP (Junior).</p></div>
+  <div class="dist cert"><a href="images/aiaap-certificate.jpg" target="_blank" rel="noopener" aria-label="Open the A IAAP Artist honour certificate, full size"><img src="images/thumbs/aiaap-certificate.jpg" alt="IAAP honour certificate: Artist, awarded to Mousumi Roychowdhury, dated 08.12.2026" loading="lazy" width="900" height="637"></a><div><b style="color:var(--gold)">A IAAP · Artist</b><p>Honour of the International Association of Art Photographers, awarded 8 December 2026 for acceptances and awards in IAAP-patronised exhibitions. It follows her earlier P IAAP (Pioneer) and J IAAP (Junior).</p><a class="vc" href="images/aiaap-certificate.jpg" target="_blank" rel="noopener">VIEW CERTIFICATE →</a></div></div>
   <div class="dist cog" id="cog" tabindex="0"><img src="images/thumbs/mid-day-meal.jpg" alt="Mid-day Meal – kingfisher with a fish beside a cormorant" loading="lazy"><div><b style="color:var(--silver)">COG India · Silver</b><p><i>Mid-day Meal</i> — wildlife photography award: a kingfisher carrying its catch while a cormorant waits. Rajarhat Wetlands.</p></div></div>
  </div>
  <p class="pat">Exhibited in 2026 under the patronage of <b>FIAP · FIP · PSA · IAAP · CPG · GPU</b></p>
